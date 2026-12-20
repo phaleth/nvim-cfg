@@ -80,4 +80,3 @@ cmp.setup({
     ['<S-Tab>'] = cmp.mapping(function() luasnip.jump(-1) end, {'i', 's'}),
   }
 })
-

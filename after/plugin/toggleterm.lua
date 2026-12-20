@@ -9,4 +9,3 @@ require('toggleterm').setup {
     direction = 'horizontal',
     autochdir = true
 }
-
