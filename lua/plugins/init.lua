@@ -23,20 +23,19 @@ return {
       "L3MON4D3/LuaSnip",
     },
   },
-  
+
   {
     "nvimtools/none-ls.nvim",
     dependencies = {
       "nvim-lua/plenary.nvim",
     },
   },
-  
-  { 'akinsho/toggleterm.nvim' },
-  
-  { 'gosukiwi/vim-smartpairs' },
-  
-  { 'mg979/vim-visual-multi' },
-  
-  { "rcarriga/nvim-dap-ui", dependencies = { "mfussenegger/nvim-dap" } },
 
+  { 'akinsho/toggleterm.nvim' },
+
+  { 'gosukiwi/vim-smartpairs' },
+
+  { 'mg979/vim-visual-multi' },
+
+  { "rcarriga/nvim-dap-ui",   dependencies = { "mfussenegger/nvim-dap" } },
 }
