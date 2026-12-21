@@ -1,5 +1,8 @@
 return {
-  { "tomasiser/vim-code-dark" },
+  {
+    "tomasiser/vim-code-dark",
+    lazy = false,
+  },
 
   {
     "hrsh7th/nvim-cmp",
