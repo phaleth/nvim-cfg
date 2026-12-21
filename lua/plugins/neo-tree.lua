@@ -9,7 +9,7 @@ return {
     },
     cmd = "Neotree",
     keys = {
-      { "<leader>e", "<cmd>Neotree toggle<CR>", desc = "Toggle file tree" },
+      { "<leader>te", "<cmd>Neotree toggle<CR>", desc = "Toggle file tree" },
     },
     opts = {
       window = { width = 30 },
