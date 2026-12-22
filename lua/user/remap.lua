@@ -48,13 +48,13 @@ vim.keymap.set("n", "<leader>Y", [["+Y]], {
   desc = "Yank line to system clipboard",
 })
 
-vim.keymap.set("i", "<leader>d", '<C-o>dd', {
+vim.keymap.set("i", "<C-k>", '<C-o>dd', {
   desc = "Delete current line",
 })
-vim.keymap.set("n", "<leader>d", [["_dd]], {
+vim.keymap.set("n", "<C-k>", [["_dd]], {
   desc = "Delete current line without yanking",
 })
-vim.keymap.set("x", "<leader>d", [["_d]], {
+vim.keymap.set("x", "<C-k>", [["_d]], {
   desc = "Delete selection without yanking",
 })
 
@@ -68,10 +68,10 @@ vim.keymap.set({ "n", "v" }, "<leader>fm", vim.lsp.buf.format, {
   desc = "Format with LSP",
 })
 
-vim.keymap.set("n", "<C-k>", "<cmd>cnext<CR>zz", {
+vim.keymap.set("n", "<C-m>", "<cmd>cnext<CR>zz", {
   desc = "Next quickfix item",
 })
-vim.keymap.set("n", "<C-j>", "<cmd>cprev<CR>zz", {
+vim.keymap.set("n", "<C-n>", "<cmd>cprev<CR>zz", {
   desc = "Previous quickfix item",
 })
 vim.keymap.set("n", "<leader>k", "<cmd>lnext<CR>zz", {
